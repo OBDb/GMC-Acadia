@@ -1,0 +1,5 @@
+command_id: DA1A.2AF11A.22448F|fc=1,c=14,f=2024-
+test_cases:
+- expected_values:
+    ACADIA_ODO: 88598.6875
+  response: 142AF11A0762448F005685AC

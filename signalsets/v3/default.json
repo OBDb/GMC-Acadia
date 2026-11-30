@@ -428,30 +428,30 @@
   "signals": [
     {"id": "ACADIA_ATF_T_VAR_7", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 7"}
   ]},
-{ "hdr": "DA1A", "rax": "2AF11A", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "448F"}, "freq": 30, "filter": { "from": 2024 },
+{ "hdr": "DA1A", "rax": "2AF11A", "pri": "14", "fcm1": true, "cmd": {"22": "448F"}, "freq": 30, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_ODO", "path": "Trips", "fmt": { "len": 32, "max": 1000000, "mul": 156.25, "div": 10000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4A7A"}, "freq": 0.25, "filter": { "from": 2024 }, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4A7A"}, "freq": 0.25, "filter": { "from": 2024 }, "dbgfilter": { "from": 2026 },
   "signals": [
     {"id": "ACADIA_FL_WHEEL_VSS", "path": "Tires", "fmt": {           "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "ACADIA_FR_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
     {"id": "ACADIA_RL_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
     {"id": "ACADIA_RR_WHEEL_VSS", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "4A7C"}, "freq": 0.25, "filter": { "from": 2024 },
+{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4A7C"}, "freq": 0.25, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_BP", "path": "Engine", "fmt": { "len": 8, "max": 11700, "min": -13800, "mul": 100, "add": -1000, "sign": true, "unit": "kilopascal" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "4C2D"}, "freq": 0.1, "filter": { "from": 2024 },
+{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4C2D"}, "freq": 0.1, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_STEER_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 720.874, "min": -720.896, "mul": 220, "div": 10000, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"}
   ]},
-{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "4C2F"}, "freq": 0.25, "filter": { "from": 2024 },
+{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4C2F"}, "freq": 0.25, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_LAT_G", "path": "Orientation", "fmt": { "len": 16, "max": 52, "min": -52, "mul": 15.92796725, "div": 10000, "sign": true, "unit": "gravity" }, "name": "Lateral acceleration", "suggestedMetric": "lateralAcceleration"}
   ]},
-{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "4C30"}, "freq": 0.25, "filter": { "from": 2024 },
+{ "hdr": "DA28", "rax": "2AF128", "pri": "14", "fcm1": true, "cmd": {"22": "4C30"}, "freq": 0.25, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_LNG_G", "path": "Orientation", "fmt": { "len": 16, "max": 52, "min": -52, "mul": 15.92796725, "div": 10000, "sign": true, "unit": "gravity" }, "name": "Longitudinal acceleration", "suggestedMetric": "longitudinalAcceleration"}
   ]},
@@ -475,11 +475,11 @@
   "signals": [
     {"id": "ACADIA_TP_FL_DA40", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
   ]},
-{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "5006"}, "freq": 15, "filter": { "from": 2024 },
+{ "hdr": "DA40", "rax": "40", "cmd": {"22": "5006"}, "freq": 15, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_TP_FR_DA40", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
   ]},
-{ "hdr": "DA40", "rax": "40", "dbg": true, "cmd": {"22": "5007"}, "freq": 15, "filter": { "from": 2024 },
+{ "hdr": "DA40", "rax": "40", "cmd": {"22": "5007"}, "freq": 15, "filter": { "from": 2024 }, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "ACADIA_TP_RR_DA40", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
   ]},
