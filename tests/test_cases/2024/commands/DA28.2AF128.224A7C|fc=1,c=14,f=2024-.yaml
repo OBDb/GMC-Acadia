@@ -1,0 +1,8 @@
+command_id: DA28.2AF128.224A7C|fc=1,c=14,f=2024-
+test_cases:
+- expected_values:
+    ACADIA_BP: 100
+  response: 142AF12804624A7C0B
+- expected_values:
+    ACADIA_BP: 2400
+  response: 142AF12804624A7C22
