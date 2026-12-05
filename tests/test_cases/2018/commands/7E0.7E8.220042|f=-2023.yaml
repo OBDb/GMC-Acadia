@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220042|f=-2023
+test_cases:
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 14.464
+  response: '7E8056200423880'
