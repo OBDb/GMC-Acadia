@@ -1,5 +1,11 @@
 command_id: 7E2.7EA.221941|f=-2023
 test_cases:
 - expected_values:
+    ACADIA_TRANS_ISS: 1355
+  response: 7EA05621941152C
+- expected_values:
+    ACADIA_TRANS_ISS: 1398
+  response: 7EA0562194115D8
+- expected_values:
     ACADIA_TRANS_ISS: 1550
   response: 7EA056219411838

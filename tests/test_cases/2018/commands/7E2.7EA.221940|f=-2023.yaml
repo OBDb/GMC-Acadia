@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ACADIA_ATF_T: 49
   response: 7EA0462194059
+- expected_values:
+    ACADIA_ATF_T: 50
+  response: 7EA046219405A

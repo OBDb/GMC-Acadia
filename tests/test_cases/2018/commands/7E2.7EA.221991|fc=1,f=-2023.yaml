@@ -1,5 +1,32 @@
 command_id: 7E2.7EA.221991|fc=1,f=-2023
 test_cases:
 - expected_values:
+    ACADIA_TC_SLIP_VSS: 32.75
+  response: 7EA056219910106
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 33.75
+  response: 7EA05621991010E
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 38.375
+  response: 7EA056219910133
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 38.5
+  response: 7EA056219910134
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 38.75
+  response: 7EA056219910136
+- expected_values:
     ACADIA_TC_SLIP_VSS: 40.625
   response: 7EA056219910145
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 42.75
+  response: 7EA056219910156
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 45.625
+  response: 7EA05621991016D
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 47.875
+  response: 7EA05621991017F
+- expected_values:
+    ACADIA_TC_SLIP_VSS: 48.125
+  response: 7EA056219910181

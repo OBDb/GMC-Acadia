@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.221C1B|f=-2023
 test_cases:
 - expected_values:
+    ACADIA_EOP_CALC: 264
+  response: 7E804621C1B42
+- expected_values:
+    ACADIA_EOP_CALC: 268
+  response: 7E804621C1B43
+- expected_values:
+    ACADIA_EOP_CALC: 272
+  response: 7E804621C1B44
+- expected_values:
+    ACADIA_EOP_CALC: 276
+  response: 7E804621C1B45
+- expected_values:
     ACADIA_EOP_CALC: 292
   response: 7E804621C1B49

@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     ACADIA_EOT: 61
   response: 7E80462005C65
+- expected_values:
+    ACADIA_EOT: 68
+  response: 7E80462005C6C
+- expected_values:
+    ACADIA_EOT: 71
+  response: 7E80462005C6F
+- expected_values:
+    ACADIA_EOT: 72
+  response: 7E80462005C70
+- expected_values:
+    ACADIA_EOT: 73
+  response: 7E80462005C71
+- expected_values:
+    ACADIA_EOT: 74
+  response: 7E80462005C72
+- expected_values:
+    ACADIA_EOT: 76
+  response: 7E80462005C74

@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.2212C3|f=-2023
 test_cases:
 - expected_values:
+    ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 0.93
+  response: 7E8056212C3003E
+- expected_values:
+    ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 0.945
+  response: 7E8056212C3003F
+- expected_values:
+    ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 0.96
+  response: 7E8056212C30040
+- expected_values:
     ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 0.975
   response: 7E8056212C30041
+- expected_values:
+    ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 0.99
+  response: 7E8056212C30042
+- expected_values:
+    ACADIA_INJECTOR_DUTY_CYCLE_BANK_1: 1.02
+  response: 7E8056212C30044
