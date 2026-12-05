@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.220042|f=-2023
 test_cases:
 - expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.749
+  response: 7E80562004235B5
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.845
+  response: '7E8056200423615'
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.86
+  response: '7E8056200423624'
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.867
+  response: 7E805620042362B
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.908
+  response: '7E8056200423654'
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.922
+  response: '7E8056200423662'
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.929
+  response: '7E8056200423669'
+- expected_values:
+    ACADIA_M_CTRL_MODULE_V: 13.95
+  response: 7E805620042367E
+- expected_values:
     ACADIA_M_CTRL_MODULE_V: 14.464
   response: '7E8056200423880'

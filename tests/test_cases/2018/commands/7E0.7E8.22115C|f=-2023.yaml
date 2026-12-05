@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22115C|f=-2023
 test_cases:
 - expected_values:
-    ACADIA_EOP_2: 42
-  response: 7E80462115C6A
+    ACADIA_EOP_2: 32.4
+  response: 7E80462115C5A
+- expected_values:
+    ACADIA_EOP_2: 43.8
+  response: 7E80462115C6D

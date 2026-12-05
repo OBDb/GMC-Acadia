@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ACADIA_ATF_T_VAR_6: 49
   response: 7EA0462280D59
+- expected_values:
+    ACADIA_ATF_T_VAR_6: 52
+  response: 7EA0462280D5C
+- expected_values:
+    ACADIA_ATF_T_VAR_6: 53
+  response: 7EA0462280D5D
+- expected_values:
+    ACADIA_ATF_T_VAR_6: 54
+  response: 7EA0462280D5E

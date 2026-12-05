@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.222345|f=-2023
 test_cases:
 - expected_values:
+    ACADIA_EOP: 228
+  response: '7E80462234539'
+- expected_values:
+    ACADIA_EOP: 232
+  response: 7E8046223453A
+- expected_values:
+    ACADIA_EOP: 248
+  response: 7E8046223453E
+- expected_values:
+    ACADIA_EOP: 260
+  response: '7E80462234541'
+- expected_values:
+    ACADIA_EOP: 272
+  response: '7E80462234544'
+- expected_values:
+    ACADIA_EOP: 280
+  response: '7E80462234546'
+- expected_values:
     ACADIA_EOP: 284
   response: '7E80462234547'
+- expected_values:
+    ACADIA_EOP: 288
+  response: '7E80462234548'
+- expected_values:
+    ACADIA_EOP: 308
+  response: 7E8046223454D

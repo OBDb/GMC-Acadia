@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221145|f=-2023
 test_cases:
 - expected_values:
-    ACADIA_HEATED_OXYGEN_SENS: 155
-  response: 7E8046211459B
+    ACADIA_HEATED_OXYGEN_SENS: 15
+  response: 7E8046211450F
+- expected_values:
+    ACADIA_HEATED_OXYGEN_SENS: 169
+  response: 7E804621145A9
