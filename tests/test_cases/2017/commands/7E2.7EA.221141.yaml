@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    ACADIA_IGN_V: 13.5
+  response: '7EA 04 62 11 41 87 '
