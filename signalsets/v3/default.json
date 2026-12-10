@@ -425,7 +425,7 @@
   "signals": [
     {"id": "ACADIA_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1141"}, "freq": 1,
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"22": "1141"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ACADIA_IGN_V", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition voltage"}
   ]},
